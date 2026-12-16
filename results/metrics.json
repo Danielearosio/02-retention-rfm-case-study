@@ -1,0 +1,17 @@
+{
+  "ordini_completati": 8849,
+  "ricavo_totale_eur": 1061535.89,
+  "riacquisto_60d_prima_pct": 18.2,
+  "riacquisto_60d_dopo_pct": 10.4,
+  "clienti_prima": 807,
+  "clienti_dopo": 1872,
+  "differenza_punti_percentuali": -7.8,
+  "intervallo_conf_95_pp": [
+    -10.8,
+    -4.8
+  ],
+  "z": -5.55,
+  "p_value": 2.86e-08,
+  "valore_medio_ordine_prima_eur": 115.67,
+  "valore_medio_ordine_dopo_eur": 126.88
+}

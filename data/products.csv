@@ -1,0 +1,121 @@
+product_id,name,category,price,unit_cost
+1,Cuffie wireless Base,Elettronica,88.99,51.76
+2,Cuffie wireless Plus,Elettronica,134.99,88.99
+3,Cuffie wireless Pro,Elettronica,68.99,51.24
+4,Caricatore USB-C Base,Elettronica,83.99,57.6
+5,Caricatore USB-C Plus,Elettronica,102.99,60.26
+6,Caricatore USB-C Pro,Elettronica,184.99,134.68
+7,Powerbank Base,Elettronica,81.99,57.13
+8,Powerbank Plus,Elettronica,121.99,63.21
+9,Powerbank Pro,Elettronica,154.99,72.71
+10,Speaker bluetooth Base,Elettronica,108.99,69.7
+11,Speaker bluetooth Plus,Elettronica,96.99,53.96
+12,Speaker bluetooth Pro,Elettronica,208.99,150.04
+13,Webcam HD Base,Elettronica,68.99,35.07
+14,Webcam HD Plus,Elettronica,124.99,57.89
+15,Webcam HD Pro,Elettronica,156.99,102.82
+16,Mouse wireless Base,Elettronica,168.99,125.1
+17,Mouse wireless Plus,Elettronica,86.99,48.81
+18,Mouse wireless Pro,Elettronica,168.99,85.65
+19,Tastiera meccanica Base,Elettronica,76.99,45.63
+20,Tastiera meccanica Plus,Elettronica,77.99,50.77
+21,Tastiera meccanica Pro,Elettronica,175.99,123.16
+22,Smartwatch Base,Elettronica,52.99,28.81
+23,Smartwatch Plus,Elettronica,81.99,56.69
+24,Smartwatch Pro,Elettronica,141.99,76.18
+25,Lampada da scrivania Base,Casa,46.99,23.12
+26,Lampada da scrivania Plus,Casa,57.99,26.22
+27,Lampada da scrivania Pro,Casa,65.99,42.86
+28,Set pentole Base,Casa,20.99,14.36
+29,Set pentole Plus,Casa,38.99,24.2
+30,Set pentole Pro,Casa,53.99,26.15
+31,Plaid Base,Casa,25.99,15.37
+32,Plaid Plus,Casa,24.99,16.98
+33,Plaid Pro,Casa,62.99,38.81
+34,Aspirapolvere portatile Base,Casa,44.99,24.35
+35,Aspirapolvere portatile Plus,Casa,39.99,23.23
+36,Aspirapolvere portatile Pro,Casa,79.99,45.8
+37,Bollitore Base,Casa,21.99,11.44
+38,Bollitore Plus,Casa,32.99,17.63
+39,Bollitore Pro,Casa,62.99,40.85
+40,Organizer cucina Base,Casa,29.99,20.55
+41,Organizer cucina Plus,Casa,56.99,32.59
+42,Organizer cucina Pro,Casa,69.99,35.0
+43,Cuscino memory Base,Casa,30.99,14.78
+44,Cuscino memory Plus,Casa,29.99,17.65
+45,Cuscino memory Pro,Casa,49.99,30.01
+46,Diffusore ambiente Base,Casa,40.99,27.01
+47,Diffusore ambiente Plus,Casa,56.99,32.16
+48,Diffusore ambiente Pro,Casa,50.99,32.59
+49,Tappetino yoga Base,Sport,24.99,11.9
+50,Tappetino yoga Plus,Sport,36.99,27.32
+51,Tappetino yoga Pro,Sport,87.99,58.07
+52,Manubri regolabili Base,Sport,38.99,28.88
+53,Manubri regolabili Plus,Sport,51.99,34.58
+54,Manubri regolabili Pro,Sport,54.99,29.24
+55,Borraccia termica Base,Sport,31.99,23.06
+56,Borraccia termica Plus,Sport,78.99,40.34
+57,Borraccia termica Pro,Sport,88.99,55.51
+58,Corda per saltare Base,Sport,36.99,26.15
+59,Corda per saltare Plus,Sport,59.99,39.94
+60,Corda per saltare Pro,Sport,82.99,52.96
+61,Fascia cardio Base,Sport,78.99,50.94
+62,Fascia cardio Plus,Sport,40.99,23.56
+63,Fascia cardio Pro,Sport,82.99,49.64
+64,Zaino running Base,Sport,59.99,29.6
+65,Zaino running Plus,Sport,97.99,61.37
+66,Zaino running Pro,Sport,60.99,44.37
+67,Elastici fitness Base,Sport,38.99,21.6
+68,Elastici fitness Plus,Sport,72.99,33.34
+69,Elastici fitness Pro,Sport,45.99,27.35
+70,Foam roller Base,Sport,49.99,23.74
+71,Foam roller Plus,Sport,117.99,70.47
+72,Foam roller Pro,Sport,87.99,54.69
+73,T-shirt tecnica Base,Abbigliamento,18.99,10.07
+74,T-shirt tecnica Plus,Abbigliamento,38.99,23.64
+75,T-shirt tecnica Pro,Abbigliamento,54.99,25.1
+76,Felpa con cappuccio Base,Abbigliamento,57.99,41.69
+77,Felpa con cappuccio Plus,Abbigliamento,48.99,30.19
+78,Felpa con cappuccio Pro,Abbigliamento,37.99,24.76
+79,Giacca antivento Base,Abbigliamento,38.99,26.05
+80,Giacca antivento Plus,Abbigliamento,53.99,26.04
+81,Giacca antivento Pro,Abbigliamento,56.99,29.58
+82,Jeans slim Base,Abbigliamento,28.99,17.87
+83,Jeans slim Plus,Abbigliamento,109.99,76.88
+84,Jeans slim Pro,Abbigliamento,90.99,49.6
+85,Sneakers urbane Base,Abbigliamento,54.99,29.54
+86,Sneakers urbane Plus,Abbigliamento,48.99,25.81
+87,Sneakers urbane Pro,Abbigliamento,53.99,26.96
+88,Cappello in lana Base,Abbigliamento,33.99,19.73
+89,Cappello in lana Plus,Abbigliamento,32.99,23.67
+90,Cappello in lana Pro,Abbigliamento,117.99,84.63
+91,Calze sportive Base,Abbigliamento,37.99,23.01
+92,Calze sportive Plus,Abbigliamento,81.99,55.88
+93,Calze sportive Pro,Abbigliamento,58.99,33.16
+94,Zaino urban Base,Abbigliamento,45.99,31.0
+95,Zaino urban Plus,Abbigliamento,54.99,40.2
+96,Zaino urban Pro,Abbigliamento,41.99,20.44
+97,Manuale SQL Base,Libri,26.99,13.39
+98,Manuale SQL Plus,Libri,16.99,10.7
+99,Manuale SQL Pro,Libri,16.99,9.23
+100,Guida Python Base,Libri,18.99,14.08
+101,Guida Python Plus,Libri,18.99,9.37
+102,Guida Python Pro,Libri,28.99,15.04
+103,Statistica pratica Base,Libri,14.99,9.79
+104,Statistica pratica Plus,Libri,9.99,6.01
+105,Statistica pratica Pro,Libri,18.99,11.86
+106,Data storytelling Base,Libri,10.99,7.6
+107,Data storytelling Plus,Libri,26.99,18.13
+108,Data storytelling Pro,Libri,25.99,12.66
+109,Java moderno Base,Libri,17.99,10.24
+110,Java moderno Plus,Libri,16.99,10.14
+111,Java moderno Pro,Libri,30.99,22.83
+112,Machine learning base Base,Libri,13.99,10.18
+113,Machine learning base Plus,Libri,17.99,11.09
+114,Machine learning base Pro,Libri,26.99,13.0
+115,Romanzo giallo Base,Libri,14.99,8.63
+116,Romanzo giallo Plus,Libri,46.99,29.55
+117,Romanzo giallo Pro,Libri,18.99,13.13
+118,Saggio di economia Base,Libri,8.99,6.16
+119,Saggio di economia Plus,Libri,21.99,10.62
+120,Saggio di economia Pro,Libri,19.99,13.77
